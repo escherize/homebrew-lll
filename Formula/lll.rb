@@ -13,25 +13,25 @@
 class Lll < Formula
   desc "Shared record for people and coding agents"
   homepage "https://github.com/escherize/lll"
-  version "1.9.0"
+  version "1.10.0"
 
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/escherize/lll/releases/download/v#{version}/lll-darwin-arm64"
-      sha256 "c03006962fac1f974dbd7dc7e74149d98998d4e6add5d5680e93c15f36762c21"
+      sha256 "433e62f254823dc5e92aae667e61878152947a4458a4fd85c10ba5f459aa159e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/escherize/lll/releases/download/v#{version}/lll-linux-amd64"
-      sha256 "dfabbe6725e6e720c9546686157b1d4064fe45eaf243a590e83256c9176511ad"
+      sha256 "d670147d52d5fd8d24ff708a5233b97db4f794825a286fea597823ec7472ae83"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/escherize/lll/releases/download/v#{version}/lll-linux-arm64"
-      sha256 "0980239cdad7e792de5566692f6b18fca7f3a57eaafc74bd8997ca2272bbeda3"
+      sha256 "43175be7ffe684dcfdf1824a693967f7d96db4d90dacae418c278c536d95a682"
     end
   end
 
